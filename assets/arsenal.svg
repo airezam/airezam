@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 210" width="1160" height="210" fill="none">
+  <defs>
+    <linearGradient id="cBg" x1="0" y1="0" x2="1160" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070a11"/>
+      <stop offset="100%" stop-color="#0c121e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pillar 1 -->
+  <rect x="2" y="2" width="372" height="206" rx="16" fill="url(#cBg)" stroke="#d9ab5c" stroke-opacity="0.45" stroke-width="1.3"/>
+  <text x="24" y="38" fill="#f8e3b0" font-family="Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">01 // SYSTEMS &amp; CRYPTO</text>
+  <text x="24" y="68" fill="#f8fafc" font-family="'Segoe UI', sans-serif" font-size="20" font-weight="800">Rust • Tokio • Noise</text>
+  <text x="24" y="96" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13.5">High-concurrency async UDP engines,</text>
+  <text x="24" y="116" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13.5">X25519 / BLAKE2s / ChaCha20-Poly1305,</text>
+  <text x="24" y="136" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13.5">Windows DPAPI &amp; zero-overhead binaries.</text>
+  <text x="24" y="176" fill="#d9ab5c" font-family="'Segoe UI', Tahoma, sans-serif" font-size="13">موتورهای پرسرعت سیستمی و رمزنگاری بومی</text>
+
+  <!-- Pillar 2 -->
+  <rect x="394" y="2" width="372" height="206" rx="16" fill="url(#cBg)" stroke="#00e676" stroke-opacity="0.45" stroke-width="1.3"/>
+  <text x="416" y="38" fill="#00e676" font-family="Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">02 // NETWORK &amp; ANTI-DPI</text>
+  <text x="416" y="68" fill="#f8fafc" font-family="'Segoe UI', sans-serif" font-size="20" font-weight="800">WireGuard • AWG • Routing</text>
+  <text x="416" y="96" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13.5">AmneziaWG 2.0 packet crafting, DPI labs,</text>
+  <text x="416" y="116" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13.5">Cloudflare WARP, Sing-box, Mihomo,</text>
+  <text x="416" y="136" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13.5">MikroTik RouterOS &amp; OpenWrt automation.</text>
+  <text x="416" y="176" fill="#00e676" font-family="'Segoe UI', Tahoma, sans-serif" font-size="13">تخصص شبکه، عبور از DPI و اتوماسیون روترها</text>
+
+  <!-- Pillar 3 -->
+  <rect x="786" y="2" width="372" height="206" rx="16" fill="url(#cBg)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.3"/>
+  <text x="808" y="38" fill="#38bdf8" font-family="Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">03 // CYBER-SOC UX</text>
+  <text x="808" y="68" fill="#f8fafc" font-family="'Segoe UI', sans-serif" font-size="20" font-weight="800">Tauri v2 • Canvas • RTL</text>
+  <text x="808" y="96" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13.5">Glassmorphism desktop experiences,</text>
+  <text x="808" y="116" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13.5">real-time radar &amp; telemetry visuals,</text>
+  <text x="808" y="136" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="13.5">first-class Persian RTL &amp; English LTR UI.</text>
+  <text x="808" y="176" fill="#38bdf8" font-family="'Segoe UI', Tahoma, sans-serif" font-size="13">طراحی رابط‌های کاربری لوکس، زنده و دوزبانه</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 220" width="1160" height="220" fill="none">
+  <defs>
+    <linearGradient id="spBg" x1="0" y1="0" x2="1160" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070a12"/>
+      <stop offset="100%" stop-color="#0a161c"/>
+    </linearGradient>
+    <linearGradient id="spBorder" x1="0" y1="0" x2="1160" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d9ab5c"/>
+      <stop offset="50%" stop-color="#00e676"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1156" height="216" rx="18" fill="url(#spBg)" stroke="url(#spBorder)" stroke-width="1.6"/>
+  <rect x="28" y="24" width="186" height="24" rx="12" fill="#17140d" stroke="#d9ab5c" stroke-opacity="0.6"/>
+  <text x="121" y="40" text-anchor="middle" fill="#f8e3b0" font-family="Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">★ FLAGSHIP RELEASE</text>
+
+  <text x="28" y="88" fill="#f8fafc" font-family="'Segoe UI', system-ui, sans-serif" font-size="30" font-weight="800">WG Scanner Ultimate v1.0 — Quantum Apex</text>
+  <text x="28" y="118" fill="#94a3b8" font-family="'Segoe UI', system-ui, sans-serif" font-size="14.5">100% Pure-Rust WireGuard / AmneziaWG 2.0 / Cloudflare WARP Scanner, DPI Lab &amp; Direct Tunnel Manager</text>
+  <text x="28" y="142" fill="#cbd5e1" font-family="'Segoe UI', Tahoma, sans-serif" font-size="14">اسکنر رمزنگاری‌شده وایرگارد، امنزیا و وارپ • آزمایشگاه تخصصی DPI • مدیریت آنی تانل با حجم ۶.۷۶ مگابایت</text>
+
+  <!-- Right Metrics Column -->
+  <g transform="translate(830, 32)">
+    <rect x="0" y="0" width="144" height="72" rx="12" fill="#0d1524" stroke="#d9ab5c" stroke-opacity="0.4"/>
+    <text x="72" y="28" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="10.5">PORTABLE SIZE</text>
+    <text x="72" y="55" text-anchor="middle" fill="#f8e3b0" font-family="Consolas, monospace" font-size="22" font-weight="800">6.76 MB</text>
+
+    <rect x="158" y="0" width="144" height="72" rx="12" fill="#0d1524" stroke="#00e676" stroke-opacity="0.4"/>
+    <text x="230" y="28" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="10.5">HANDSHAKE</text>
+    <text x="230" y="55" text-anchor="middle" fill="#00e676" font-family="Consolas, monospace" font-size="15.5" font-weight="800">NOISE_IKPSK2</text>
+
+    <rect x="0" y="84" width="144" height="72" rx="12" fill="#0d1524" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="72" y="112" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="10.5">CORE ENGINE</text>
+    <text x="72" y="139" text-anchor="middle" fill="#38bdf8" font-family="Consolas, monospace" font-size="17" font-weight="800">RUST + TOKIO</text>
+
+    <rect x="158" y="84" width="144" height="72" rx="12" fill="#0d1524" stroke="#c084fc" stroke-opacity="0.4"/>
+    <text x="230" y="112" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="10.5">UI &amp; LANG</text>
+    <text x="230" y="139" text-anchor="middle" fill="#d8b4fe" font-family="Consolas, monospace" font-size="16" font-weight="800">FA RTL / EN</text>
+  </g>
+
+  <!-- Bottom CTA Strip -->
+  <rect x="28" y="164" width="236" height="32" rx="8" fill="#0d2b22" stroke="#00e676" stroke-opacity="0.55"/>
+  <text x="146" y="184" text-anchor="middle" fill="#00e676" font-family="Consolas, monospace" font-size="12" font-weight="700">→ Explore Repository &amp; v1.0</text>
+</svg>
