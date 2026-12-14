@@ -52,7 +52,7 @@ I turn complex low-level protocols (**WireGuard `Noise_IKpsk2`**, **AmneziaWG 2.
 
 <br />
 
-[![Download Portable EXE](https://img.shields.io/badge/⬇️_Download_v1.0_(6.76_MB)-00c853?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/airezam/wg-scanner-ultimate/releases/latest/download/WGScannerUltimate_v1.0.exe)
+[![Download Portable EXE](https://img.shields.io/badge/⬇️_Download_v1.1_(6.77_MB)-00c853?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/airezam/wg-scanner-ultimate/releases/latest/download/WGScannerUltimate_v1.1.exe)
 &nbsp;
 [![Live Website](https://img.shields.io/badge/🌐_Live_Showcase-d9ab5c?style=for-the-badge&logo=githubpages&logoColor=05060a)](https://airezam.github.io/wg-scanner-ultimate/)
 &nbsp;
